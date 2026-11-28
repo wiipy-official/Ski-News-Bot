@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-11-27",
-  "last_success_at": "2026-11-27T18:00:00Z",
+  "last_post_date": "2026-11-28",
+  "last_success_at": "2026-11-28T18:03:20Z",
   "last_run": {
-    "at": "2026-11-27T18:00:00Z",
+    "at": "2026-11-28T18:03:20Z",
     "status": "success",
-    "summary": "Published profile post to discord: Val Thorens, France"
+    "summary": "Published fact post to discord: The first chairlift was installed at Sun Valley, Idaho, in 1936."
   },
   "pending": null,
   "consecutive_failures": 0,

@@ -268,5 +268,23 @@
     ],
     "media_id": null,
     "permalink": ""
+  },
+  {
+    "key": "fact:first-chairlift",
+    "kind": "fact",
+    "topic": "lifts",
+    "title": "The first chairlift was installed at Sun Valley, Idaho, in 1936.",
+    "headline": "The first chairlift was installed at Sun Valley, Idaho, in 1936.",
+    "url": "",
+    "source": "Editorial",
+    "posted_at": "2026-11-28T18:03:20Z",
+    "image": "2026-11-28-fact-first-chairlift.jpg",
+    "caption": "Did you know? The first chairlift was installed at Sun Valley, Idaho, in 1936.\n\nEngineers reportedly adapted a system used to load bananas onto ships. Sun Valley had opened as a purpose-built ski resort that same year.\n\nPhoto: Schi11 (CC BY-SA 4.0), Wikimedia Commons. Illustrative image.\n\n#sunvalley #skihistory #chairlift #gondola #skilift #skiing #skiresort #snow #wintersports #mountains #skinews",
+    "photo_title": "File:DSCN0044 (2).jpg",
+    "posted_to": [
+      "discord"
+    ],
+    "media_id": null,
+    "permalink": ""
   }
 ]

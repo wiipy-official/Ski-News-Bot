@@ -613,5 +613,53 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-11-28T18:03:14Z",
+    "finished": "2026-11-28T18:03:20Z",
+    "status": "success",
+    "summary": "Published fact post to discord: The first chairlift was installed at Sun Valley, Idaho, in 1936.",
+    "lines": [
+      {
+        "t": "2026-11-28T18:03:18Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-11-28T18:03:18Z",
+        "level": "INFO",
+        "msg": "Fetched 201 items from 12 feeds"
+      },
+      {
+        "t": "2026-11-28T18:03:18Z",
+        "level": "INFO",
+        "msg": "45 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-11-28T18:03:18Z",
+        "level": "INFO",
+        "msg": "Stage 'news' had nothing suitable - falling back"
+      },
+      {
+        "t": "2026-11-28T18:03:18Z",
+        "level": "INFO",
+        "msg": "Stage 'profile' had nothing suitable - falling back"
+      },
+      {
+        "t": "2026-11-28T18:03:18Z",
+        "level": "INFO",
+        "msg": "Using stage 'fact': The first chairlift was installed at Sun Valley, Idaho, in 1936."
+      },
+      {
+        "t": "2026-11-28T18:03:19Z",
+        "level": "INFO",
+        "msg": "Photo: File:DSCN0044 (2).jpg (CC BY-SA 4.0)"
+      },
+      {
+        "t": "2026-11-28T18:03:20Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
