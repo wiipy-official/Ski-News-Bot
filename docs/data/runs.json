@@ -661,5 +661,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-04T22:24:44Z",
+    "finished": "2026-12-04T22:24:51Z",
+    "status": "success",
+    "summary": "Published news post to discord: New Chairlift and Reimagined Restaurant Set to Open at Aspen Snowmass,",
+    "lines": [
+      {
+        "t": "2026-12-04T22:24:48Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-04T22:24:48Z",
+        "level": "INFO",
+        "msg": "Fetched 204 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-04T22:24:48Z",
+        "level": "INFO",
+        "msg": "51 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-04T22:24:49Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': New Chairlift and Reimagined Restaurant Set to Open at Aspen Snowmass, CO, This "
+      },
+      {
+        "t": "2026-12-04T22:24:50Z",
+        "level": "INFO",
+        "msg": "Photo: File:Ski resort, Soelden (P1032643).jpg (CC BY-SA 4.0)"
+      },
+      {
+        "t": "2026-12-04T22:24:51Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
