@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-04",
-  "last_success_at": "2026-12-04T22:24:51Z",
+  "last_post_date": "2026-12-05",
+  "last_success_at": "2026-12-05T22:14:19Z",
   "last_run": {
-    "at": "2026-12-04T22:24:51Z",
+    "at": "2026-12-05T22:14:19Z",
     "status": "success",
-    "summary": "Published news post to discord: New Chairlift and Reimagined Restaurant Set to Open at Aspen Snowmass,"
+    "summary": "Published news post to discord: The Magic of Powder Skiing: Why We Love It and How to Ski It Better"
   },
   "pending": null,
   "consecutive_failures": 0,
