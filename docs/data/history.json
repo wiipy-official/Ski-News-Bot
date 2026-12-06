@@ -322,5 +322,23 @@
     ],
     "media_id": null,
     "permalink": ""
+  },
+  {
+    "key": "fact:wet-bulb",
+    "kind": "fact",
+    "topic": "snowmaking",
+    "title": "Snowmaking depends on wet-bulb temperature, not just air temperature.",
+    "headline": "Snowmaking depends on wet-bulb temperature, not just air temperature.",
+    "url": "",
+    "source": "Editorial",
+    "posted_at": "2026-12-06T21:42:50Z",
+    "image": "2026-12-06-fact-wet-bulb.jpg",
+    "caption": "Did you know? Snowmaking depends on wet-bulb temperature, not just air temperature.\n\nDry air lets water droplets cool as they evaporate, so snow guns can make snow at higher air temperatures when humidity is low.\n\nPhoto: Wald1siedel (CC BY-SA 3.0), Wikimedia Commons. Illustrative image.\n\n#snowmaking #snowscience #snowcannon #skiindustry #skiing #skiresort #snow #wintersports #mountains #skinews",
+    "photo_title": "File:Snow production.JPG",
+    "posted_to": [
+      "discord"
+    ],
+    "media_id": null,
+    "permalink": ""
   }
 ]

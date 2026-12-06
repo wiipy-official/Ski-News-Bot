@@ -737,5 +737,53 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-06T21:42:45Z",
+    "finished": "2026-12-06T21:42:50Z",
+    "status": "success",
+    "summary": "Published fact post to discord: Snowmaking depends on wet-bulb temperature, not just air temperature.",
+    "lines": [
+      {
+        "t": "2026-12-06T21:42:48Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-06T21:42:48Z",
+        "level": "INFO",
+        "msg": "Fetched 202 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-06T21:42:48Z",
+        "level": "INFO",
+        "msg": "42 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-06T21:42:48Z",
+        "level": "INFO",
+        "msg": "Stage 'news' had nothing suitable - falling back"
+      },
+      {
+        "t": "2026-12-06T21:42:48Z",
+        "level": "INFO",
+        "msg": "Stage 'profile' had nothing suitable - falling back"
+      },
+      {
+        "t": "2026-12-06T21:42:48Z",
+        "level": "INFO",
+        "msg": "Using stage 'fact': Snowmaking depends on wet-bulb temperature, not just air temperature."
+      },
+      {
+        "t": "2026-12-06T21:42:49Z",
+        "level": "INFO",
+        "msg": "Photo: File:Snow production.JPG (CC BY-SA 3.0)"
+      },
+      {
+        "t": "2026-12-06T21:42:50Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
