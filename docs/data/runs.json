@@ -785,5 +785,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-14T22:12:19Z",
+    "finished": "2026-12-14T22:12:26Z",
+    "status": "success",
+    "summary": "Published news post to discord: Stevens Pass Ski Resort opens for first day of the season; Ski area be",
+    "lines": [
+      {
+        "t": "2026-12-14T22:12:22Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-14T22:12:22Z",
+        "level": "INFO",
+        "msg": "Fetched 207 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-14T22:12:23Z",
+        "level": "INFO",
+        "msg": "47 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-14T22:12:23Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': Stevens Pass Ski Resort opens for first day of the season; Ski area begins 90th "
+      },
+      {
+        "t": "2026-12-14T22:12:24Z",
+        "level": "INFO",
+        "msg": "Photo: File:3 Zinnen Dolomites ski resort 1.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "t": "2026-12-14T22:12:26Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
