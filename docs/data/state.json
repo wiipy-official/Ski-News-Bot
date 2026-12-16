@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-14",
-  "last_success_at": "2026-12-14T22:12:26Z",
+  "last_post_date": "2026-12-16",
+  "last_success_at": "2026-12-16T18:47:23Z",
   "last_run": {
-    "at": "2026-12-14T22:12:26Z",
+    "at": "2026-12-16T18:47:23Z",
     "status": "success",
-    "summary": "Published news post to discord: Stevens Pass Ski Resort opens for first day of the season; Ski area be"
+    "summary": "Published news post to discord: Breckenridge Ski Resort gets green light to tap 16 million gallons of "
   },
   "pending": null,
   "consecutive_failures": 0,

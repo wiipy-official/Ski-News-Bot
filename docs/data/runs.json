@@ -823,5 +823,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-16T18:47:15Z",
+    "finished": "2026-12-16T18:47:23Z",
+    "status": "success",
+    "summary": "Published news post to discord: Breckenridge Ski Resort gets green light to tap 16 million gallons of ",
+    "lines": [
+      {
+        "t": "2026-12-16T18:47:19Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-16T18:47:19Z",
+        "level": "INFO",
+        "msg": "Fetched 201 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-16T18:47:19Z",
+        "level": "INFO",
+        "msg": "48 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-16T18:47:20Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': Breckenridge Ski Resort gets green light to tap 16 million gallons of additional"
+      },
+      {
+        "t": "2026-12-16T18:47:21Z",
+        "level": "INFO",
+        "msg": "Photo: File:Alpine Austrian Tyrolean Style Village Chalet Mittersill Alpine Resort Cannon Mountain Ski Area Franconia Notch New Hampshire.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "t": "2026-12-16T18:47:23Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
