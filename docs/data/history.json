@@ -412,5 +412,23 @@
     ],
     "media_id": null,
     "permalink": ""
+  },
+  {
+    "key": "fact:gun-types",
+    "kind": "fact",
+    "topic": "snowmaking",
+    "title": "Snow guns come in two main types: fan guns and snow lances.",
+    "headline": "Snow guns come in two main types: fan guns and snow lances.",
+    "url": "",
+    "source": "Editorial",
+    "posted_at": "2026-12-19T19:39:45Z",
+    "image": "2026-12-19-fact-gun-types.jpg",
+    "caption": "Did you know? Snow guns come in two main types: fan guns and snow lances.\n\nFan guns blow atomised water through cold air with a large fan. Lances are tall poles that spray water and compressed air from height.\n\n#snowmaking #snowcannon #skiindustry #skiing #skiresort #snow #wintersports #mountains #skinews",
+    "photo_title": null,
+    "posted_to": [
+      "discord"
+    ],
+    "media_id": null,
+    "permalink": ""
   }
 ]

@@ -937,5 +937,58 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-19T19:39:14Z",
+    "finished": "2026-12-19T19:39:45Z",
+    "status": "success",
+    "summary": "Published fact post to discord: Snow guns come in two main types: fan guns and snow lances.",
+    "lines": [
+      {
+        "t": "2026-12-19T19:39:42Z",
+        "level": "WARN",
+        "msg": "Feed problem - SnowBrains: ReadTimeout: HTTPSConnectionPool(host='snowbrains.com', port=443): Read timed out. (read timeout=25)"
+      },
+      {
+        "t": "2026-12-19T19:39:42Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-19T19:39:42Z",
+        "level": "INFO",
+        "msg": "Fetched 182 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-19T19:39:43Z",
+        "level": "INFO",
+        "msg": "31 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-19T19:39:43Z",
+        "level": "INFO",
+        "msg": "Stage 'news' had nothing suitable - falling back"
+      },
+      {
+        "t": "2026-12-19T19:39:43Z",
+        "level": "INFO",
+        "msg": "Stage 'profile' had nothing suitable - falling back"
+      },
+      {
+        "t": "2026-12-19T19:39:43Z",
+        "level": "INFO",
+        "msg": "Using stage 'fact': Snow guns come in two main types: fan guns and snow lances."
+      },
+      {
+        "t": "2026-12-19T19:39:43Z",
+        "level": "INFO",
+        "msg": "No licensed photo found - using typographic layout"
+      },
+      {
+        "t": "2026-12-19T19:39:45Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]

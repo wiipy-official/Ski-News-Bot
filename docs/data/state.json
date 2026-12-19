@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-18",
-  "last_success_at": "2026-12-18T19:36:30Z",
+  "last_post_date": "2026-12-19",
+  "last_success_at": "2026-12-19T19:39:45Z",
   "last_run": {
-    "at": "2026-12-18T19:36:30Z",
+    "at": "2026-12-19T19:39:45Z",
     "status": "success",
-    "summary": "Published news post to discord: Arc’teryx Opens Snow Hub Pop-Up in Niseko, Japan, Letting Skiers Test "
+    "summary": "Published fact post to discord: Snow guns come in two main types: fan guns and snow lances."
   },
   "pending": null,
   "consecutive_failures": 0,
