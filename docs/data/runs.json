@@ -990,5 +990,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-20T19:10:26Z",
+    "finished": "2026-12-20T19:10:31Z",
+    "status": "success",
+    "summary": "Published news post to discord: SnowBrains Forecast: Monday Powder in Hakuba, Japan, Before Snow Shift",
+    "lines": [
+      {
+        "t": "2026-12-20T19:10:29Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-20T19:10:29Z",
+        "level": "INFO",
+        "msg": "Fetched 204 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-20T19:10:29Z",
+        "level": "INFO",
+        "msg": "32 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-20T19:10:30Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': SnowBrains Forecast: Monday Powder in Hakuba, Japan, Before Snow Shifts to Hokka"
+      },
+      {
+        "t": "2026-12-20T19:10:31Z",
+        "level": "INFO",
+        "msg": "Photo: File:Paradise Hut -BEARS Cafe-.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "t": "2026-12-20T19:10:31Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
