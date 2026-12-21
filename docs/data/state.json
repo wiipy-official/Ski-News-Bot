@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-20",
-  "last_success_at": "2026-12-20T19:10:31Z",
+  "last_post_date": "2026-12-21",
+  "last_success_at": "2026-12-21T21:35:43Z",
   "last_run": {
-    "at": "2026-12-20T19:10:31Z",
+    "at": "2026-12-21T21:35:43Z",
     "status": "success",
-    "summary": "Published news post to discord: SnowBrains Forecast: Monday Powder in Hakuba, Japan, Before Snow Shift"
+    "summary": "Published news post to discord: SnowBrains Forecast: Aspen Snowmass Could See Up to 13 Inches With Lig"
   },
   "pending": null,
   "consecutive_failures": 0,
