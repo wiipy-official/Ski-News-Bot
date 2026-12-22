@@ -1066,5 +1066,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-22T19:00:05Z",
+    "finished": "2026-12-22T19:00:13Z",
+    "status": "success",
+    "summary": "Published news post to discord: SnowBrains Forecast: Japan’s Christmas Weekend Powder Favors Hokkaido ",
+    "lines": [
+      {
+        "t": "2026-12-22T19:00:09Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-22T19:00:09Z",
+        "level": "INFO",
+        "msg": "Fetched 211 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-22T19:00:09Z",
+        "level": "INFO",
+        "msg": "38 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-22T19:00:10Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': SnowBrains Forecast: Japan’s Christmas Weekend Powder Favors Hokkaido and Myoko"
+      },
+      {
+        "t": "2026-12-22T19:00:11Z",
+        "level": "INFO",
+        "msg": "Photo: File:Snowy Trees at Warner Mountain Lookout Tower, Willamette National Forest (34315311932).jpg (Public domain)"
+      },
+      {
+        "t": "2026-12-22T19:00:13Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
