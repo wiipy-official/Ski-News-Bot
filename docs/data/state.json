@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-22",
-  "last_success_at": "2026-12-22T19:00:13Z",
+  "last_post_date": "2026-12-23",
+  "last_success_at": "2026-12-23T19:52:00Z",
   "last_run": {
-    "at": "2026-12-22T19:00:13Z",
+    "at": "2026-12-23T19:52:00Z",
     "status": "success",
-    "summary": "Published news post to discord: SnowBrains Forecast: Japan’s Christmas Weekend Powder Favors Hokkaido "
+    "summary": "Published news post to discord: Colorado ski resorts see up to 10 fresh inches of snow for Christmas w"
   },
   "pending": null,
   "consecutive_failures": 0,
