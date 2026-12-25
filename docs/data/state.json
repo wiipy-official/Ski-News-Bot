@@ -1,10 +1,10 @@
 {
-  "last_post_date": "2026-12-24",
-  "last_success_at": "2026-12-24T19:52:27Z",
+  "last_post_date": "2026-12-25",
+  "last_success_at": "2026-12-25T19:40:18Z",
   "last_run": {
-    "at": "2026-12-24T19:52:27Z",
+    "at": "2026-12-25T19:40:18Z",
     "status": "success",
-    "summary": "Published news post to discord: Aspen Snowmass, CO, and Niseko, Japan, Team Up in Major Japan-U.S. Ski"
+    "summary": "Published news post to discord: SnowBrains Forecast: Pacific Northwest Weekend Storm Favors Sunday Pow"
   },
   "pending": null,
   "consecutive_failures": 0,

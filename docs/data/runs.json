@@ -1180,5 +1180,43 @@
         "msg": "Published to Discord"
       }
     ]
+  },
+  {
+    "started": "2026-12-25T19:40:13Z",
+    "finished": "2026-12-25T19:40:18Z",
+    "status": "success",
+    "summary": "Published news post to discord: SnowBrains Forecast: Pacific Northwest Weekend Storm Favors Sunday Pow",
+    "lines": [
+      {
+        "t": "2026-12-25T19:40:16Z",
+        "level": "WARN",
+        "msg": "Feed problem - Freeskier: HTTPError: 429 Client Error: Too Many Requests for url: https://freeskier.com/feed"
+      },
+      {
+        "t": "2026-12-25T19:40:16Z",
+        "level": "INFO",
+        "msg": "Fetched 207 items from 12 feeds"
+      },
+      {
+        "t": "2026-12-25T19:40:16Z",
+        "level": "INFO",
+        "msg": "39 verified, relevant, fresh, non-duplicate candidates"
+      },
+      {
+        "t": "2026-12-25T19:40:17Z",
+        "level": "INFO",
+        "msg": "Using stage 'news': SnowBrains Forecast: Pacific Northwest Weekend Storm Favors Sunday Powder Turns"
+      },
+      {
+        "t": "2026-12-25T19:40:17Z",
+        "level": "INFO",
+        "msg": "No licensed photo found - using typographic layout"
+      },
+      {
+        "t": "2026-12-25T19:40:18Z",
+        "level": "INFO",
+        "msg": "Published to Discord"
+      }
+    ]
   }
 ]
